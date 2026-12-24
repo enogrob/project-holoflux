@@ -15,6 +15,8 @@ At its center, **HOLOFLUX** enables meaning to evolve across context, space, and
 - [Key Concepts](#key-concepts)
 - [Guiding Principles](#guiding-principles)
 - [Scope](#scope)
+- [Origin and Authorship](#origin-and-authorship)
+- [Intellectual Property](#intellectual-property)
 - [References](#references)
 
 ## Summary
@@ -177,6 +179,18 @@ This README describes only public concepts and relationships. Diagrams are expla
 
 **Conceptual relationship:** These are complementary intellectual inspirations for HOLOFLUX's relational perspective and ZOAT's exploration of coherent semantic expression—not evidence of technical implementation or scientific validation.
 Further public background: [ZOAT](https://github.com/ezoatworks/zoat) and [project-skills](https://github.com/enogrob/project-skills).
+
+## Origin and Authorship
+
+HOLOFLUX was created by Roberto Nogueira under Zoatworks. The project explores the relational unfolding of meaning between implicit understanding and explicit expression within the Ground Architecture.
+
+The public documentation and Git history record the evolution of its concepts and perspectives.
+
+## Intellectual Property
+
+Original project materials remain the property of their respective copyright holders. Unless otherwise stated in an applicable license or notice, no additional license is granted for these materials.
+
+Third-party materials remain subject to their respective licenses and rights. This notice does not override existing licenses or permissions.
 
 ## References
 
