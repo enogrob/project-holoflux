@@ -162,18 +162,18 @@ The compact cycle illustrates the semantic unit. A useful outcome may be a clear
 
 ## Key Concepts
 
-- **IOP and ZOAT:** IOP is the proposed intent-oriented programming paradigm; ZOAT is an experimental AI-native semantic language expressing it. The optional language guidance can be interpreted conversationally. The HOLOFLUX project separately explores a bounded runtime.
+- **🎯 🟢 IOP and ZOAT:** IOP is the proposed intent-oriented programming paradigm; ZOAT is an experimental AI-native semantic language expressing it. The optional language guidance can be interpreted conversationally. The HOLOFLUX project separately explores a bounded runtime.
 
-- **Intent:** The purpose, questions, goals, and context that give work direction.
-- **Knowledge in context:** Ideas and perspectives considered in relation to one another rather than in isolation.
-- **Meaning:** Concepts, relationships, and perspectives that help people make sense of a situation.
-- **Inquiry:** Exploring questions and observations while remaining open to what is not yet understood.
-- **Coherence:** Considering whether interpretations fit their context while recognizing uncertainty.
-- **Space and time:** Understanding is situated and may evolve across contexts and moments.
-- **Perspectives:** Each expression reveals aspects of a larger whole without exhausting it.
-- **Explication:** Making understanding visible and communicable through forms such as explanations, diagrams, or other media.
-- **Learning and revision:** Using reflection and experience to refine understanding and reopen inquiry.
-- **Human-centered action:** Applying understanding in ways that remain connected to people's needs and judgment.
+- **🎯 Intent:** The purpose, questions, goals, and context that give work direction.
+- **📚 Knowledge in context:** Ideas and perspectives considered in relation to one another rather than in isolation.
+- **💡 Meaning:** Concepts, relationships, and perspectives that help people make sense of a situation.
+- **🔎 Inquiry:** Exploring questions and observations while remaining open to what is not yet understood.
+- **⚖️ Coherence:** Considering whether interpretations fit their context while recognizing uncertainty.
+- **🌐 Space and time:** Understanding is situated and may evolve across contexts and moments.
+- **👁️ Perspectives:** Each expression reveals aspects of a larger whole without exhausting it.
+- **📤 Explication:** Making understanding visible and communicable through forms such as explanations, diagrams, or other media.
+- **🔄 Learning and revision:** Using reflection and experience to refine understanding and reopen inquiry.
+- **▶️ Human-centered action:** Applying understanding in ways that remain connected to people's needs and judgment.
 
 ## Guiding Principles
 
