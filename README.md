@@ -158,7 +158,7 @@ flowchart TD
 
 The compact cycle illustrates the semantic unit. A useful outcome may be a clearer unknown or a revised question.
 
-**A learning analogy** · Andrej Karpathy’s microGPT makes the essentials of GPT training and inference visible in a small Python implementation. ZOAT’s optional semantic guidance likewise aims to make a small set of relationships easy to inspect. The analogy concerns explanatory simplicity. microGPT is a neural-network implementation and does not implement ZOAT or HOLOFLUX.
+**A learning analogy** · Andrej Karpathy’s [microGPT](https://karpathy.github.io/2026/02/12/microgpt/) makes the essentials of GPT training and inference visible in a small Python implementation. ZOAT’s optional semantic guidance likewise aims to make a small set of relationships easy to inspect. The analogy concerns explanatory simplicity. microGPT is a neural-network implementation and does not implement ZOAT or HOLOFLUX.
 
 ## Key Concepts
 
