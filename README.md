@@ -141,11 +141,19 @@ The optional HOLOFLUX guidance in ZOAT uses a relational perspective to explore 
 The HOLOFLUX project has a broader architectural scope. It explores meaning across representations and includes an experimental Ruby runtime for bounded epistemic work. The optional ZOAT guidance shares a conceptual interest in meaning and unfolding; it does not yet establish a complete integration with this runtime.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontSize":"13px"},"flowchart":{"minNodeWidth":0,"wrappingWidth":200,"padding":8,"nodeSpacing":36,"rankSpacing":44,"curve":"basis"}}}%%
 flowchart TD
-  A(["Intention"]) --> B(["Inquiry"])
-  B --> C(["Understanding"])
-  C -.->|New evidence| B
-  C -->|When requested| D(["Expression"])
+  A(["🎯 Intention"]) --> B(["🔎 Inquiry"])
+  B --> C(["🧠 Understanding"])
+  C -.->|Revise with evidence| B
+  C -->|When requested| D(["📤 Expression"])
+
+  classDef context fill:#D9EAF7,stroke:#7AA6C2,color:#3E342C
+  classDef understanding fill:#DCEFD6,stroke:#86A878,color:#3E342C
+  classDef projection fill:#ECEBE8,stroke:#9C9992,color:#3E342C
+  class A,B context
+  class C understanding
+  class D projection
 ```
 
 The compact cycle illustrates the semantic unit. A useful outcome may be a clearer unknown or a revised question.
