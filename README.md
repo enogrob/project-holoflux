@@ -244,3 +244,7 @@ Wholeness, interconnectedness, and the relationship between implicate and explic
 Mathematical archetypes, natural patterns, symmetry, geometry, and proportion offer a perspective on recognizing relationships and expressing them through meaningful forms.
 
 <br clear="all">
+
+---
+
+Crafted (c) 2026 by Zoatworks - **Turning Complexity into Understanding**
