@@ -12,6 +12,7 @@ At its center, **HOLOFLUX** enables meaning to evolve across context, space, and
 - [Ground Architecture](#ground-architecture)
 - [Concepts Map](#concepts-map)
 - [Conceptual Architecture](#conceptual-architecture)
+- [ZOAT and HOLOFLUX](#zoat-and-holoflux)
 - [Key Concepts](#key-concepts)
 - [Guiding Principles](#guiding-principles)
 - [Scope](#scope)
@@ -25,11 +26,11 @@ Ground Architecture brings together five complementary perspectives:
 
 - **COSMOS** gives knowledge a navigable context across domains.
 - **IOP (Intent-Oriented Programming)** is a proposed paradigm that orients inquiry and realization around intention and understanding.
-- **ZOAT** is an experimental AI-native semantic language for expressing IOP through meaningful declarations; its language contract is maintained in the [ZOAT repository](https://github.com/ezoatworks/zoat).
+- **ZOAT** is an experimental AI-native semantic language for expressing IOP through meaningful declarations; its language contract is maintained in the [public ZOAT project](https://github.com/enogrob/project-zoat).
 - **HOLOFLUX** offers the relational perspective of meaning unfolding between implicit understanding and explicit expression; it is not a separate mandatory processing stage.
 - **FACTORIES** help turn structured meaning into clear, shareable forms.
 
-**Cosmic Cycles** is complementary, reusable guidance for movements of understanding, realization, and reflection. It is not a sixth Ground Architecture stage, an alternative to HOLOFLUX, or a required execution pipeline; the canonical responsibilities live in [the Cosmic Cycles skill](https://github.com/enogrob/project-skills/tree/main/skills/zoat-cosmic-cycles).
+**Cosmic Cycles** is complementary, reusable guidance for movements of understanding, realization, and reflection. It is not a sixth Ground Architecture stage, an alternative to HOLOFLUX, or a required execution pipeline; it can guide reflection when relevant.
 
 Together, they describe a human-centered cycle: explore a wider context, develop understanding, create and share useful forms, then learn from the result. The cycle is iterative; experience can reshape both understanding and intent.
 
@@ -133,9 +134,27 @@ flowchart TD
     classDef observation fill:#DDF3E8,stroke:#78AA91,color:#3E342C,stroke-width:2px;
 ```
 
+## ZOAT and HOLOFLUX
+
+The optional HOLOFLUX guidance in ZOAT uses a relational perspective to explore how implicit understanding can be expressed and revisited. Its focus is a small semantic unit of evolving understanding: an intention, inquiry, a qualified understanding and possible revision. It can be used as conversational guidance without a HOLOFLUX runtime.
+
+The HOLOFLUX project has a broader architectural scope. It explores meaning across representations and includes an experimental Ruby runtime for bounded epistemic work. The optional ZOAT guidance shares a conceptual interest in meaning and unfolding; it does not yet establish a complete integration with this runtime.
+
+```mermaid
+flowchart TD
+  A(["Intention"]) --> B(["Inquiry"])
+  B --> C(["Understanding"])
+  C -.->|New evidence| B
+  C -->|When requested| D(["Expression"])
+```
+
+The compact cycle illustrates the semantic unit. A useful outcome may be a clearer unknown or a revised question.
+
+**A learning analogy** · Andrej Karpathy’s microGPT makes the essentials of GPT training and inference visible in a small Python implementation. ZOAT’s optional semantic guidance likewise aims to make a small set of relationships easy to inspect. The analogy concerns explanatory simplicity. microGPT is a neural-network implementation and does not implement ZOAT or HOLOFLUX.
+
 ## Key Concepts
 
-- **IOP and ZOAT:** IOP is the proposed intent-oriented programming paradigm; ZOAT is an experimental AI-native semantic language expressing it. This public description does not claim a verified runtime or reveal execution internals.
+- **IOP and ZOAT:** IOP is the proposed intent-oriented programming paradigm; ZOAT is an experimental AI-native semantic language expressing it. The optional language guidance can be interpreted conversationally. The HOLOFLUX project separately explores a bounded runtime.
 
 - **Intent:** The purpose, questions, goals, and context that give work direction.
 - **Knowledge in context:** Ideas and perspectives considered in relation to one another rather than in isolation.
@@ -168,7 +187,7 @@ flowchart TD
 
 ## Scope
 
-This README describes only public concepts and relationships. Diagrams are explanatory maps, not implementation blueprints. Runtime design, orchestration, private interfaces, algorithms, internal configuration, and unreleased capabilities are outside its scope.
+This README describes public concepts and relationships. The project includes an experimental Ruby runtime for bounded epistemic inquiry. The diagrams are conceptual maps; runtime internals, private interfaces and unreleased capabilities remain outside this public overview.
 
 ## Intellectual References
 
@@ -178,7 +197,7 @@ This README describes only public concepts and relationships. Diagrams are expla
 | Wholeness, interconnectedness, and the conceptual relationship between implicate and explicate order. | Mathematical archetypes, natural patterns, symmetry, geometry, and proportion. |
 
 **Conceptual relationship:** These are complementary intellectual inspirations for HOLOFLUX's relational perspective and ZOAT's exploration of coherent semantic expression—not evidence of technical implementation or scientific validation.
-Further public background: [ZOAT](https://github.com/ezoatworks/zoat) and [project-skills](https://github.com/enogrob/project-skills).
+Further public background: [ZOAT](https://github.com/enogrob/project-zoat).
 
 ## Origin and Authorship
 
@@ -194,7 +213,11 @@ Third-party materials remain subject to their respective licenses and rights. Th
 
 ## References
 
-These books offer conceptual perspectives for the themes discussed here; they do not establish the project's implementation or capabilities.
+- [Public ZOAT project](https://github.com/enogrob/project-zoat) — intent-oriented semantic notation.
+- [Andrej Karpathy, microGPT](https://karpathy.github.io/2026/02/12/microgpt/) — a compact explanation of GPT training and inference.
+- [microGPT source](https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95) — the reference implementation.
+
+These public references offer conceptual and educational perspectives. They do not establish the project’s implementation or capabilities.
 
 - <a href="https://www.routledge.com/Wholeness-and-the-Implicate-Order/Bohm/p/book/9780415289795"><img src="images/wholeness-and-the-implicate-order.jpg" alt="Cover of Wholeness and the Implicate Order by David Bohm" width="128" height="171" align="left" hspace="16"></a>
 
