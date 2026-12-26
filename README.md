@@ -136,7 +136,7 @@ flowchart TD
 
 ## ZOAT and HOLOFLUX
 
-![ZOAT — AI-Native Language](https://raw.githubusercontent.com/enogrob/project-zoat/main/images/cover.webp)
+![ZOAT and HOLOFLUX](https://raw.githubusercontent.com/enogrob/project-zoat/main/images/context-zoat-holoflux-illustrated.webp)
 
 The optional HOLOFLUX guidance in ZOAT uses a relational perspective to explore how implicit understanding can be expressed and revisited. Its focus is a small semantic unit of evolving understanding: an intention, inquiry, a qualified understanding and possible revision. It can be used as conversational guidance without a HOLOFLUX runtime.
 
