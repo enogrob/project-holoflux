@@ -17,7 +17,6 @@ At its center, **HOLOFLUX** enables meaning to evolve across context, space, and
 - [Guiding Principles](#guiding-principles)
 - [Scope](#scope)
 - [Project Status](#project-status)
-- [Intellectual References](#intellectual-references)
 - [Origin and Authorship](#origin-and-authorship)
 - [License](#license)
 - [References](#references)
@@ -206,16 +205,6 @@ This README describes public concepts and relationships. The diagrams are concep
 HOLOFLUX is experimental. Its semantic foundations and Ground Architecture are working conceptual models. Bounded epistemic inquiry is at the prototype stage. Full operational IOP, cross-system orchestration and automated delivery remain research directions.
 
 The [project status](docs/project-status.md) records scope, capability boundaries and proposed explanatory illustrations.
-
-## Intellectual References
-
-| Wholeness & unfolding | Mathematical patterns in nature |
-| :--- | :--- |
-| **David Bohm** · [*Wholeness and the Implicate Order* (1980)](https://www.routledge.com/Wholeness-and-the-Implicate-Order/Bohm/p/book/9780415289795) | **Michael S. Schneider** · [*A Beginner's Guide to Constructing the Universe* (1994)](https://books.google.com.br/books/about/A_Beginner_s_Guide_to_Constructing_the_U.html?id=3JwMAwAAQBAJ) |
-| Wholeness, interconnectedness, and the conceptual relationship between implicate and explicate order. | Mathematical archetypes, natural patterns, symmetry, geometry, and proportion. |
-
-**Conceptual relationship:** These are complementary intellectual inspirations for HOLOFLUX's relational perspective and ZOAT's exploration of coherent semantic expression—not evidence of technical implementation or scientific validation.
-Further public background: [ZOAT](https://github.com/enogrob/project-zoat).
 
 ## Origin and Authorship
 
