@@ -16,6 +16,8 @@ At its center, **HOLOFLUX** enables meaning to evolve across context, space, and
 - [Key Concepts](#key-concepts)
 - [Guiding Principles](#guiding-principles)
 - [Scope](#scope)
+- [Project Status](#project-status)
+- [Intellectual References](#intellectual-references)
 - [Origin and Authorship](#origin-and-authorship)
 - [License](#license)
 - [References](#references)
@@ -197,7 +199,13 @@ The compact cycle illustrates the semantic unit. A useful outcome may be a clear
 
 ## Scope
 
-This README describes public concepts and relationships. The project includes an experimental Ruby runtime for bounded epistemic inquiry. The diagrams are conceptual maps; runtime internals, private interfaces and unreleased capabilities remain outside this public overview.
+This README describes public concepts and relationships. The diagrams are conceptual maps and do not establish executable integrations.
+
+## Project Status
+
+HOLOFLUX is experimental. Its semantic foundations and Ground Architecture are working conceptual models. Bounded epistemic inquiry is at the prototype stage. Full operational IOP, cross-system orchestration and automated delivery remain research directions.
+
+The [project status](docs/project-status.md) records scope, capability boundaries and proposed explanatory illustrations.
 
 ## Intellectual References
 
@@ -221,7 +229,7 @@ Original materials in this repository, including its documentation, conceptual d
 
 Third-party materials, including third-party book cover images, remain subject to their respective rights and licenses. The license does not grant rights to use project names or trademarks beyond the terms stated in the license.
 
-HOLOFLUX is experimental. This license applies to the materials distributed in this repository and does not grant access to private or unreleased implementations.
+HOLOFLUX is experimental. This license applies to the materials distributed in this repository.
 
 ## References
 
