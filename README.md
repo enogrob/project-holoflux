@@ -166,7 +166,7 @@ The compact cycle illustrates the semantic unit. A useful outcome may be a clear
 
 ## Key Concepts
 
-- **🎯 🟢 IOP and ZOAT:** IOP is the proposed intent-oriented programming paradigm; ZOAT is an experimental AI-native semantic language expressing it. The optional language guidance can be interpreted conversationally. The HOLOFLUX project separately explores a bounded runtime.
+- **🎯IOP and 🟢 ZOAT:** IOP is the proposed intent-oriented programming paradigm; ZOAT is an experimental AI-native semantic language expressing it. The optional language guidance can be interpreted conversationally. The HOLOFLUX project separately explores a bounded runtime.
 
 - **🎯 Intent:** The purpose, questions, goals, and context that give work direction.
 - **📚 Knowledge in context:** Ideas and perspectives considered in relation to one another rather than in isolation.
