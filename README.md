@@ -166,14 +166,19 @@ The compact cycle illustrates the semantic unit. A useful outcome may be a clear
 
 ## Infographics
 
-The thumbnails open the full-size illustrations. These earlier visual explorations use some historical terminology and layouts. The current conceptual scope is described in the README and [project status](docs/project-status.md).
+### HOLOFLUX
 
-| HOLOFLUX | Intent-Oriented Programming |
-| --- | --- |
-| [![HOLOFLUX infographic thumbnail](infographs/thumbnails/holoflux.webp)](infographs/holoflux.png) | [![IOP infographic thumbnail](infographs/thumbnails/iop.webp)](infographs/iop.png) |
-| Meaning, expression, observation and revision. [Open full image](infographs/holoflux.png) | Intent, understanding, planning, action and reflection. [Open full image](infographs/iop.png) |
+[![HOLOFLUX conceptual infographic](infographs/holoflux.png)](infographs/holoflux.png)
 
-The illustrations are conceptual. Their sequences and implementation labels do not establish current runtime capabilities. For IOP, the current distinction between epistemic and operational intent remains important.
+Meaning, expression, observation and revision. [Open full image](infographs/holoflux.png).
+
+### Intent-Oriented Programming
+
+[![IOP conceptual infographic](infographs/iop.png)](infographs/iop.png)
+
+Intent, understanding, planning, action and reflection. [Open full image](infographs/iop.png).
+
+These earlier illustrations use some historical terminology and layouts. Their sequences and implementation labels do not establish current runtime capabilities. See the [project status](docs/project-status.md) for current scope, including the distinction between epistemic and operational intent.
 
 ## Key Concepts
 
