@@ -13,6 +13,7 @@ At its center, **HOLOFLUX** enables meaning to evolve across context, space, and
 - [Concepts Map](#concepts-map)
 - [Conceptual Architecture](#conceptual-architecture)
 - [ZOAT and HOLOFLUX](#zoat-and-holoflux)
+- [Infographics](#infographics)
 - [Key Concepts](#key-concepts)
 - [Guiding Principles](#guiding-principles)
 - [Scope](#scope)
@@ -162,6 +163,17 @@ flowchart TD
 The compact cycle illustrates the semantic unit. A useful outcome may be a clearer unknown or a revised question.
 
 **A learning analogy** · Andrej Karpathy’s [microGPT](https://karpathy.github.io/2026/02/12/microgpt/) makes the essentials of GPT training and inference visible in a small Python implementation. ZOAT’s optional semantic guidance likewise aims to make a small set of relationships easy to inspect. The analogy concerns explanatory simplicity. microGPT is a neural-network implementation and does not implement ZOAT or HOLOFLUX.
+
+## Infographics
+
+The thumbnails open the full-size illustrations. These earlier visual explorations use some historical terminology and layouts. The current conceptual scope is described in the README and [project status](docs/project-status.md).
+
+| HOLOFLUX | Intent-Oriented Programming |
+| --- | --- |
+| [![HOLOFLUX infographic thumbnail](infographs/thumbnails/holoflux.webp)](infographs/holoflux.png) | [![IOP infographic thumbnail](infographs/thumbnails/iop.webp)](infographs/iop.png) |
+| Meaning, expression, observation and revision. [Open full image](infographs/holoflux.png) | Intent, understanding, planning, action and reflection. [Open full image](infographs/iop.png) |
+
+The illustrations are conceptual. Their sequences and implementation labels do not establish current runtime capabilities. For IOP, the current distinction between epistemic and operational intent remains important.
 
 ## Key Concepts
 
