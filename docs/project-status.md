@@ -20,7 +20,7 @@ An inquiry may end with a clearer unresolved question. A generated answer alone 
 
 ## Documentation and visual status
 
-The README presents two earlier conceptual illustrations, HOLOFLUX and IOP, as clickable covers. Their terminology and layouts may differ from the current model. Full-size images are available in [infographs](../infographs/holoflux.png) and [IOP](../infographs/iop.png).
+The README presents two earlier conceptual illustrations, HOLOFLUX and IOP, as 120 × 90 pixel clickable thumbnails beside their descriptions. Their terminology and layouts may differ from the current model. Full-size images are available in [infographs](../infographs/holoflux.png) and [IOP](../infographs/iop.png).
 
 The README maps describe conceptual relationships. The Ground Architecture cover illustrates the five perspectives and their connection through meaning. It is an editorial illustration and does not establish runtime integration.
 
